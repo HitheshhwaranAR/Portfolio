@@ -250,7 +250,7 @@ Upload to GitHub Pages for free hosting.
 ```
 
 ## OUTPUT
-![Uploading image.png…]()
+<img width="1365" height="601" alt="image" src="https://github.com/user-attachments/assets/acad2405-b2b3-479a-9a23-9b3da7a102ca" />
 
 
 ## RESULT
